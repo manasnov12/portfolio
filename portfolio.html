@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manas | Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body data-scroll-container>
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <div id="loader">
+        <div class="loader-content">
+            <h2 class="loader-text">MANAS.DEV</h2>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">MANAS<span>.</span></div>
+            <div class="menu-btn">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-scroll-to>Home</a></li>
+                <li><a href="#about" data-scroll-to>About</a></li>
+                <li><a href="#skills" data-scroll-to>Skills</a></li>
+                <li><a href="#certificates" data-scroll-to>Certificates</a></li>
+                <li><a href="#contact" data-scroll-to>Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="section hero" data-scroll-section>
+        <div class="gradient-sphere"></div>
+        <div class="hero-content">
+            <h4 class="reveal-text">WELCOME TO MY WORLD</h4>
+            <h1 class="reveal-text">Building <span>Digital</span> Future</h1>
+            <p class="reveal-text">I craft modern digital experiences through elegant, full-stack builds. High performance, zero compromise.</p>
+            <div class="cta-wrapper reveal-text">
+                <a href="#contact" class="btn primary-btn" data-scroll-to>Start A Project <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section" data-scroll-section>
+        <div class="container">
+            <h2 class="section-title" data-scroll data-scroll-speed="1">About Me</h2>
+            <div class="about-wrapper">
+                <div class="about-image" data-scroll data-scroll-speed="1.2">
+                    <img src="port.jpg" alt="Manas Profile">
+                </div>
+                <div class="about-content">
+                    <p class="highlight">I am Manas, a Full Stack Developer.</p>
+                    <p class="about-desc">I specialize in crafting high-end digital experiences where pixel-perfect design meets robust, scalable architecture. My journey involves turning complex logic into seamless, human-centric user interfaces.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>03+</h3>
+                            <p>Global Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>20+</h3>
+                            <p>Mini Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section" data-scroll-section>
+        <div class="container">
+            <h2 class="section-title">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon-html"></i>
+                    <h3>Front-End</h3>
+                    <p>React, HTML5, GSAP</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js skill-icon-js"></i>
+                    <h3>Logic</h3>
+                    <p>JavaScript ES6+, TypeScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python skill-icon-py"></i>
+                    <h3>Back-End</h3>
+                    <p>Python, Node.js, SQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-layer-group skill-icon-ui"></i>
+                    <h3>UI/UX</h3>
+                    <p>Figma & Motion Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section" data-scroll-section>
+        <div class="container">
+            <h2 class="section-title">certificates</h2>
+            <div class="cert-grid">
+                <div class="cert-card" data-scroll data-scroll-speed="0.5">
+                    <div class="cert-img"><img src="skill6.png" alt="Cert 1"></div>
+                    <h3>Video Editing</h3>
+                </div>
+                <div class="cert-card" data-scroll data-scroll-speed="0.7">
+                    <div class="cert-img"><img src="skill 2.png" alt="Cert 2"></div>
+                    <h3>Prompt-Engineering</h3>
+                </div>
+                <div class="cert-card" data-scroll data-scroll-speed="0.6">
+                    <div class="cert-img"><img src="skill1.png" alt="Cert 3"></div>
+                    <h3>Genrative-AI</h3>
+                </div>
+                <div class="cert-card" data-scroll data-scroll-speed="0.8">
+                    <div class="cert-img"><img src="skill3.jpg" alt="Cert 4"></div>
+                    <h3>Python</h3>
+                </div>
+                <div class="cert-card" data-scroll data-scroll-speed="0.9">
+                    <div class="cert-img"><img src="skill4.png" alt="Cert 5"></div>
+                    <h3>FEA-Orgniozation</h3>
+                </div>
+                <div class="cert-card" data-scroll data-scroll-speed="0.7">
+                    <div class="cert-img"><img src="skill5.png" alt="Cert 6"></div>
+                    <h3>AI-Tools</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section" data-scroll-section>
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p>Looking for a developer who understands both business logic and design aesthetic? Drop me a message.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <textarea placeholder="Tell me about your project" rows="5"></textarea>
+                    <button type="submit" class="btn primary-btn">Let's Connect</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer data-scroll-section>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">MANAS<span>.</span></div>
+                    <p>I craft modern digital experiences through elegant, full-stack builds. High performance, zero compromise.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#certificates">Certificates</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Stay Connected</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-line"></div>
+                <p class="footer-copy">&copy; 2026 Manas Dev. Handcrafted with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>
